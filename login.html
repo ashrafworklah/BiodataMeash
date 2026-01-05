@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+
+
+  <form id="loginForm">
+    
+    <h2>Login To Meash Biodata</h2>
+    <label for="username" class="username">Username:</label><br>
+    <input type="text" id="username" name="username" required><br><br>
+
+
+    <input type="submit" value="Login">
+  </form>
+  </div>
+
+  <script>
+    const form = document.getElementById('loginForm');
+
+    form.addEventListener('submit', function(event) {
+      event.preventDefault(); // prevent default form submission
+      // Automatically go to index.html
+      window.location.href = "index.html";
+    });
+  </script>
+  
+  <style>
+     .page-wrapper {
+    width: 100vw;       /* full width of the page */
+    height: 100vh;      /* full height of the page */
+    display: flex;      /* for centering the form */
+    justify-content: center; /* center horizontally */
+    align-items: center;     /* center vertically */
+    background-color:greenyellow; 
+}
+     body {
+      height: 100vh; 
+      display: flex; 
+      justify-content: center; 
+      align-items: center;     
+      background: #f0f2f5;   
+    }
+  </style>
+
+</body>
+</html>
